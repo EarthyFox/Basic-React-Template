@@ -1,0 +1,101 @@
+:root {
+  /* Color Palette - Black & Earth Tones */
+  --color-bg-primary: #121212;
+  /* Very dark grey/almost black */
+  --color-bg-secondary: #1e1e1e;
+  /* Panel/Sidebar background */
+  --color-bg-tertiary: #2d2d2d;
+  /* Input/Card background */
+
+  --color-text-primary: #e0e0e0;
+  --color-text-secondary: #a0a0a0;
+
+  --color-accent-earth: #8D7B68;
+  /* Muted brown/Taupe */
+  --color-accent-clay: #C89F81;
+  /* Warm clay */
+  --color-accent-olive: #6B705C;
+  /* Muted olive */
+  --color-accent-sand: #F0EAD6;
+  /* Light sand - for contrast */
+
+  --color-border: #333333;
+
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-primary);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  min-width: 320px;
+  min-height: 100vh;
+
+  /* Premium Earth Tone Nebula Background - User Provided Image */
+  background-color: var(--color-bg-primary);
+  background-image: url('./assets/background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+#root {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  /* Establish flex context for the Layout */
+}
+
+/* Custom Scrollbar for a premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-bg-tertiary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent-earth);
+}
+
+/* Utility classes */
+.flex {
+  display: flex;
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.h-full {
+  height: 100%;
+}
+
+.w-full {
+  width: 100%;
+}
